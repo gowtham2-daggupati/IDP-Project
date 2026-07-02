@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Result</title>
+
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #eef2f7;
+}
+
+.container {
+    width: 600px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Prediction Result</h2>
+<h3>{{ result }}</h3>
+
+<img src="data:image/png;base64,{{ graph }}" />
+
+</div>
+
+</body>
+</html>
